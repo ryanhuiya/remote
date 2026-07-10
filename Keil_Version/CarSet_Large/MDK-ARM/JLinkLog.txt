@@ -1,0 +1,47 @@
+T8FCC 003:817.433   SEGGER J-Link V9.12 Log File
+T8FCC 003:822.975   DLL Compiled: Jan 21 2026 12:03:31
+T8FCC 003:823.004   Logging started @ 2026-06-03 06:24
+T8FCC 003:823.028   Process: C:\Keil_v5\UV4\UV4.exe
+T8FCC 003:823.457 - 3823.053ms 
+T8FCC 003:823.591 JLINK_SetWarnOutHandler(...)
+T8FCC 003:823.602 - 0.130ms 
+T8FCC 003:823.614 JLINK_OpenEx(...)
+T8FCC 003:825.898   
+  ***** Error: 
+T8FCC 003:825.926   Cannot connect to J-Link.
+T8FCC 003:826.279 - 2.665ms returns "Cannot connect to J-Link."
+T8FCC 003:826.452 
+  ***** Warning: 
+T8FCC 003:826.473 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T8FCC 003:826.490 JLINK_GetHardwareVersion()
+T8FCC 003:827.350   
+  ***** Error: 
+T8FCC 003:827.465   Cannot connect to J-Link.
+T8FCC 003:827.513 - 1.022ms 
+T8FCC 004:868.557 JLINK_IsOpen()
+T8FCC 004:868.602 - 0.038ms returns 0x00
+T8FCC 004:868.610 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T8FCC 004:869.146 - 0.536ms returns 0xFFFFFFFF
+T8FCC 004:869.163 JLINK_EnableLog(...)
+T8FCC 004:869.167 - 0.004ms 
+T8FCC 004:869.175 JLINK_SetLogFile(...)
+T8FCC 004:869.179 - 0.007ms 
+T8FCC 004:869.183 JLINK_SetWarnOutHandler(...)
+T8FCC 004:869.187 - 0.003ms 
+T8FCC 004:869.191 JLINK_OpenEx(...)
+T8FCC 004:870.105   
+  ***** Error: 
+T8FCC 004:870.113   Cannot connect to J-Link.
+T8FCC 004:870.215 - 1.024ms returns "Cannot connect to J-Link."
+T8FCC 004:870.370 
+  ***** Warning: 
+T8FCC 004:870.377 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T8FCC 004:870.383 JLINK_GetHardwareVersion()
+T8FCC 004:871.145   
+  ***** Error: 
+T8FCC 004:871.153   Cannot connect to J-Link.
+T8FCC 004:871.204 - 0.820ms 
+T8FCC 008:106.353 JLINK_Close()
+T8FCC 008:106.561 - 0.207ms
+T8FCC 008:111.277   
+T8FCC 008:111.292   Closed
